@@ -7,7 +7,7 @@ B.Sc. Computer Engineering @ AASTMT (Rank #1 · GPA 3.93/4.00 · Expected Jan 20
 [![Codeforces](https://img.shields.io/badge/Codeforces-Expert%201618-1F8ACB?style=flat&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Ahmedhassan3233)
 [![Email](https://img.shields.io/badge/Email-ahmed.h.moustafa2003%40gmail.com-333333?style=flat&logo=gmail&logoColor=white)](mailto:ahmed.h.moustafa2003@gmail.com)
 
-I build low-latency LLM/VLM serving backends, evaluated RAG pipelines, and structured-output inference systems in Python and Modern C++.
+I build low-latency LLM/VLM serving backends, evaluated RAG pipelines, and inference systems in Python and Modern C++.
 
 ---
 
